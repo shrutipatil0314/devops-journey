@@ -1,13 +1,13 @@
-🚀 My DevOps Journey
+###🚀 My DevOps Journey
 
 Welcome! This repository documents my path from beginner to DevOps engineer. I'm learning in public, building hands-on projects, and tracking progress along the way.
 
-🎯 Goal
+##🎯 Goal
 Become a DevOps engineer by mastering Linux, containers, CI/CD, cloud, and Infrastructure as Code, and by proving it with real projects.
 
 ---
 
-🗺️ Roadmap & Progress
+##🗺️ Roadmap & Progress
 
 | # | Topic | Status | Repository |
 |---|-------|--------|------------|
@@ -25,22 +25,54 @@ Become a DevOps engineer by mastering Linux, containers, CI/CD, cloud, and Infra
 
 ---
 
- 🐧 Step 1: Linux
+##📚 Step-by-Step Details
+1️⃣ Linux ✅
 
-This is where my journey started. My Linux repo covers the fundamentals every DevOps engineer needs.
+What I learned: file system, permissions, users and groups, processes, package management, services (systemd), cron jobs, logs, SSH. 👉 Open my Linux repository
 
-👉 **[Go to my Linux repository](https://github.com/shrutipatil0314/linux-cloud-journey)**
+2️⃣ Git & GitHub 🔄
 
-What's inside:
-- Essential commands and file system navigation
-- File permissions and ownership
-- Users and groups
-- Process and service management
-- Package management
-- Networking basics
-- Shell scripting practice
+Goal: init, commit, branch, merge, pull requests, rebase, resolving conflicts, .gitignore, GitHub workflows.
 
----
+3️⃣ Networking Basics ⏳
+
+Goal: IP addressing, subnets, DNS, HTTP/HTTPS, ports, firewalls, load balancers.
+
+4️⃣ Shell Scripting ⏳
+
+Goal: variables, loops, conditions, functions, automation scripts (backups, log cleanup, health checks).
+
+5️⃣ Docker ⏳
+
+Goal: images, containers, Dockerfile, volumes, networks, docker-compose, pushing to Docker Hub.
+
+6️⃣ CI/CD ⏳
+
+Goal: build, test, and deploy pipelines using GitHub Actions and Jenkins.
+
+7️⃣ Cloud (AWS / Azure) ⏳
+
+Goal: EC2/VMs, S3/Storage, IAM, VPC, load balancers, auto scaling.
+
+8️⃣ Terraform ⏳
+
+Goal: providers, resources, variables, state, modules, provisioning cloud infrastructure with code.
+
+9️⃣ Ansible ⏳
+
+Goal: inventory, playbooks, roles, automating server configuration.
+
+🔟 Kubernetes ⏳
+
+Goal: pods, deployments, services, ingress, ConfigMaps, secrets, Helm.
+
+1️⃣1️⃣ Monitoring & Logging ⏳
+
+Goal: Prometheus, Grafana dashboards, alerts, centralized logging (ELK / Loki).
+
+1️⃣2️⃣ Final Project ⏳
+
+Goal: a complete pipeline: code → GitHub → CI/CD → Docker → Terraform → Kubernetes → Monitoring.
 
 ## 📅 Learning Timeline
 
