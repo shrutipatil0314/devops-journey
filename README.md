@@ -1,13 +1,13 @@
-# 🚀 My DevOps Journey
+🚀 My DevOps Journey
 
 Welcome! This repository documents my path from beginner to DevOps engineer. I'm learning in public, building hands-on projects, and tracking progress along the way.
 
-## 🎯 Goal
+🎯 Goal
 Become a DevOps engineer by mastering Linux, containers, CI/CD, cloud, and Infrastructure as Code, and by proving it with real projects.
 
 ---
 
-## 🗺️ Roadmap & Progress
+🗺️ Roadmap & Progress
 
 | # | Topic | Status | Repository |
 |---|-------|--------|------------|
@@ -25,11 +25,11 @@ Become a DevOps engineer by mastering Linux, containers, CI/CD, cloud, and Infra
 
 ---
 
-## 🐧 Step 1: Linux
+ 🐧 Step 1: Linux
 
 This is where my journey started. My Linux repo covers the fundamentals every DevOps engineer needs.
 
-👉 **[Go to my Linux repository](https://github.com/YOUR-USERNAME/YOUR-LINUX-REPO)**
+👉 **[Go to my Linux repository](https://github.com/shrutipatil0314/linux-cloud-journey)**
 
 What's inside:
 - Essential commands and file system navigation
@@ -46,7 +46,7 @@ What's inside:
 
 | Month | What I Learned | Output |
 |-------|----------------|--------|
-| Month 1 | Linux fundamentals | [Linux repo](https://github.com/YOUR-USERNAME/YOUR-LINUX-REPO) |
+| Month 1 | Linux fundamentals | [Linux repo](https://github.com/shrutipatil0314/linux-cloud-journey) |
 | Month 2 | Git & GitHub | *Update soon* |
 | Month 3 | Docker | *Update soon* |
 
@@ -67,8 +67,7 @@ What's inside:
 
 - GitHub: [shrutipatil0314](https://github.com/YOUR-USERNAME)
 - LinkedIn: [Patil shruti](https://www.linkedin.com/in/patil-shruti-1a312a3555555555550333333331409225/)
-- Email: your.email@example.com
-
+- Email: shrutipatil140312@gmail.com
 ---
 
 ⭐ If you find this useful, feel free to star the repo and follow my progress!
