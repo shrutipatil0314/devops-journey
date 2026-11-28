@@ -11,7 +11,7 @@ Become a DevOps engineer by mastering Linux, containers, CI/CD, cloud, and Infra
 
 | # | Topic | Status | Repository |
 |---|-------|--------|------------|
-| 1 | Linux | ✅ Done | [**linux**](https://github.com/YOUR-USERNAME/YOUR-LINUX-REPO) |
+| 1 | Linux | ✅ Done | [**linux**](https://github.com/shrutipatil0314/linux-cloud-journey) |
 | 2 | Git & GitHub | 🔄 In progress | *Coming soon* |
 | 3 | Shell Scripting | ⏳ Planned | *Coming soon* |
 | 4 | Docker | ⏳ Planned | *Coming soon* |
@@ -65,8 +65,8 @@ What's inside:
 
 ## 📬 Connect With Me
 
-- GitHub: [@YOUR-USERNAME](https://github.com/YOUR-USERNAME)
-- LinkedIn: [Your Name](https://linkedin.com/in/YOUR-PROFILE)
+- GitHub: [shrutipatil0314](https://github.com/YOUR-USERNAME)
+- LinkedIn: [Patil shruti](https://www.linkedin.com/in/patil-shruti-1a312a3555555555550333333331409225/)
 - Email: your.email@example.com
 
 ---
