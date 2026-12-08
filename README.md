@@ -18,7 +18,7 @@ Become a DevOps engineer by mastering Linux, containers, CI/CD, cloud, and Infra
 | 5 | CI/CD (GitHub Actions / Jenkins) | ⏳ Planned | *Coming soon* |
 | 6 | Kubernetes | ⏳ Planned | *Coming soon* |
 | 7 | Terraform / Ansible | ⏳ Planned | *Coming soon* |
-| 8 | Cloud (AWS / Azure) | ⏳ Planned | *Coming soon* |
+| 8 | Cloud (AWS / Azure) | ⏳ Planned |[cloud](https://github.com/shrutipatil0314/cloud-journey) |
 | 9 | Monitoring (Prometheus & Grafana) | ⏳ Planned | *Coming soon* |
 
 **Legend:** ✅ Done · 🔄 In progress · ⏳ Planned
