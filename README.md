@@ -12,7 +12,7 @@ Become a DevOps engineer by mastering Linux, containers, CI/CD, cloud, and Infra
 | # | Topic | Status | Repository |
 |---|-------|--------|------------|
 | 1 | Linux | ✅ Done | [**linux**](https://github.com/shrutipatil0314/linux-cloud-journey) |
-| 2 | Git & GitHub | 🔄 In progress | *Coming soon* |
+| 2 | Git & GitHub | 🔄 In progress | [**git-hub**](https://github.com/shrutipatil0314/git-github-journey) |
 | 3 | Shell Scripting | ⏳ Planned | *Coming soon* |
 | 4 | Docker | ⏳ Planned | *Coming soon* |
 | 5 | CI/CD (GitHub Actions / Jenkins) | ⏳ Planned | *Coming soon* |
